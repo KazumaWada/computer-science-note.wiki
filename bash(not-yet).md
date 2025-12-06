@@ -1,0 +1,1 @@
+[シェルスクリプト](https://github.com/KazumaWada/computer-science-note/wiki/%E3%82%B7%E3%82%A7%E3%83%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88)のシェバングについて調べておく。
