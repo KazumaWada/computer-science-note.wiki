@@ -1,3 +1,5 @@
+厳密にいうと、DBの中にこの関数みたいなやつが一緒に入っている。
+
 
 ```sql
 CREATE OR REPLACE FUNCTION 関数名(引数)
