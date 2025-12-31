@@ -4,7 +4,7 @@
 
 - migrationsされるファイルの命名規則が存在する。
 
-V<version>__<description>.sql <br>
+Vversion__description.sql <br>
 db/migration/
   ├── V1__create_users.sql
   ├── V2__create_skillsheets.sql
