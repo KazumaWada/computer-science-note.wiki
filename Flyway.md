@@ -10,3 +10,7 @@ db/migration/
   ├── V2__create_skillsheets.sql
   ├── V3__add_index_to_users.sql
 とか。
+
+<br>
+- v1はversionという意味だけど、アプリケーション内でDDLを種類ごとに分けたかったら、v1,v2,v3と書いていくこともあるから、v1はアプリケーションで使う最初のDDL全てというわけでもない。
+- V1が複数あるとエラーになる。v2,v3と作成していくのが決まりになっている。
